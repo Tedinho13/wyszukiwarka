@@ -8,12 +8,15 @@
     --blue-color-1: #1477d3;
     --blue-color-2: #142794;
     --text-color-1: #eee;
+    --text-color-2: #333;
     --bgc-color-1: #bbb;
+    --bgc-color-2: #181527;
+    --err-color: #e60d0d;
 }
 
 html {
     font-size: 62.5%;
-    color: var(--text-color);
+    color: var(--text-color-2);
     font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -21,32 +24,48 @@ html {
     display: flex;
     flex-direction: column;
     align-items: center;
-    height: 100vh;
+    min-height: 100vh;
     width: 100%;
-    background-color: #181527;
-}
-
-.search__label {
-    width: 90%;
+    background-color: var(--bgc-color-2);
 }
 
 .search__input {
-    width: 100%;
+    width: 90%;
     margin-top: 3rem;
     padding: .6rem .9rem;
     font-size: 1.8rem;
     color: inherit;
     border: 2px solid var(--blue-color-1);
+    border-radius: 10px;
     background-color: var(--bgc-color-1);
     outline: none;
+}
+
+.search__input::placeholder {
+    opacity: .6;
 }
 
 .search__input:focus, .search__input:focus-visible {
     background-color: var(--text-color-1);
 }
 
+.search-message {
+    opacity: 0;
+    width: 50%;
+    margin-top: 2rem;
+    color: var(--text-color-1);
+    transition: .3s;
+}
+
+.search-message.active {
+    opacity: 1;
+}
+
+
+/* LISTA */
+
 .list {
-    margin-top: 4rem;
+    margin: 1.7rem auto;
     list-style: none;
     width: 50%;
 }
@@ -54,17 +73,23 @@ html {
 .list__item {
     display: flex;
     justify-content: space-between;
+    padding: .4rem .8rem;
     margin-top: 1rem;
     font-size: 1.4rem;
     color: var(--text-color-1);
-}
-
-.list__empty {
-    color: red;
+    background-color: var(--blue-color-1);
+    transition: .3s;
+    cursor: pointer;
 }
 
 @media(min-width: 768px) {
     html {
     font-size: clamp(75%, 1.5vw, 100%);
+    }
+}
+
+@media(min-width: 1024px) {
+    .list__item:hover {
+        background-color: rgba(20, 39, 148, .8);
     }
 }

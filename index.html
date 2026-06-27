@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,12 +8,13 @@
     <link rel="stylesheet" href="style.css">
     <script defer src="js/script.js" type="module"></script>
 </head>
+
 <body>
-    <div class="container">
-        <label class="search__label">
-            <input class="search__input" type="text" placeholder="Szukaj" aria-label="Szukaj">
-        </label>
+    <div class="container">     
+            <input class="search__input" type="text" placeholder="Szukaj przedmiotu" aria-label="Szukaj przedmiotu">
+        <p class="search-message">Znaleziono <span class="amount"></span> przedmiotów:</p>
         <ul class="list"></ul>
     </div>
 </body>
+
 </html>

@@ -59,6 +59,14 @@ const data = [
     name: "biurko",
     price: 850,
   },
+  {
+    name: "konsola",
+    price: 900,
+  },
+  {
+    name: "pralka",
+    price: 1400,
+  },
 ];
 
 export default data;
