@@ -24,7 +24,7 @@ const renderList = (query) => {
         </li>`;
         })
         .join("")
-    : null;
+    : "";
 
   if (filtered.length) {
     searchMessage.innerHTML = `Znaleziono <span class="amount">${filtered.length}</span> produktów:`;

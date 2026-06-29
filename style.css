@@ -47,6 +47,7 @@ html {
 
 .search__input:focus, .search__input:focus-visible {
     background-color: var(--text-color-1);
+    outline: none;
 }
 
 .search-message {
@@ -59,8 +60,12 @@ html {
 
 .search-message.active {
     opacity: 1;
+    font-size: 1.2rem;
 }
 
+.amount {
+    font-weight: bold;
+}
 
 /* LISTA */
 
